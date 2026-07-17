@@ -3764,7 +3764,6 @@ dependencies = [
  "bevy_audio",
  "bevy_camera",
  "bevy_core_pipeline",
- "bevy_diagnostic",
  "bevy_ecs",
  "bevy_image",
  "bevy_input",
