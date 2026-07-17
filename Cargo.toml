@@ -1,33 +1,30 @@
-[workspace]
-members = [
-    "crates/*"
-]
+[package]
+name = "RHYMengine"
+version = "0.1.0"
+edition = "2024"
 
-resolver = "3"
-
-[workspace.dependencies]
-avian3d = "=0.7.0"
-bevy_animation = "=0.19.0"
-bevy_anti_alias = "=0.19.0"
-bevy_app = "=0.19.0"
-bevy_asset = "=0.19.0"
-bevy_audio = "=0.19.0"
-bevy_camera = "=0.19.0"
-bevy_core_pipeline = "=0.19.0"
-bevy_ecs = "=0.19.0"
-bevy_image = "=0.19.0"
-bevy_input = "=0.19.0"
-bevy_light = "=0.19.0"
-bevy_log = "=0.19.0"
-bevy_mesh = "=0.19.0"
-bevy_pbr = "=0.19.0"
-bevy_post_process = "=0.19.0"
-bevy_render = "=0.19.0"
-bevy_state = "=0.19.0"
-bevy_time = "=0.19.0"
-bevy_transform = "=0.19.0"
-bevy_window = "=0.19.0"
-bevy_winit = "=0.19.0"
-
-[workspace.lints.rust]
-warnings = "deny"
+[dependencies]
+avian3d = "0.7.0"
+bevy_animation = "0.19.0"
+bevy_anti_alias = "0.19.0"
+bevy_app = "0.19.0"
+bevy_asset = "0.19.0"
+bevy_audio = "0.19.0"
+bevy_camera = "0.19.0"
+bevy_core_pipeline = "0.19.0"
+bevy_ecs = "0.19.0"
+bevy_hanabi = { version = "0.19.0", default-features = false, features = ["3d"] }
+bevy_image = "0.19.0"
+bevy_input = "0.19.0"
+bevy_input_focus = "0.19.0"
+bevy_light = "0.19.0"
+bevy_log = "0.19.0"
+bevy_mesh = "0.19.0"
+bevy_pbr = "0.19.0"
+bevy_post_process = "0.19.0"
+bevy_render = { version = "0.19.0", default-features = false, features = ["multi_threaded", "morph"] }
+bevy_state = "0.19.0"
+bevy_time = "0.19.0"
+bevy_transform = "0.19.0"
+bevy_window = "0.19.0"
+bevy_winit = "0.19.0"

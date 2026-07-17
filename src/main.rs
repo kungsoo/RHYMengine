@@ -7,6 +7,8 @@ use bevy_time::TimePlugin;
 use bevy_transform::TransformPlugin;
 
 use bevy_input::InputPlugin;
+use bevy_input_focus::{InputDispatchPlugin, InputFocusPlugin};
+
 use bevy_window::WindowPlugin;
 use bevy_winit::WinitPlugin;
 
@@ -31,6 +33,8 @@ use bevy_audio::AudioPlugin;
 
 use bevy_state::app::StatesPlugin;
 
+use bevy_hanabi::prelude::HanabiPlugin;
+
 use avian3d::{
     PhysicsPlugins,
     prelude::{Collider, RigidBody},
@@ -50,7 +54,10 @@ fn main() {
 
     app.add_plugins(WindowPlugin::default());
     app.add_plugins(WinitPlugin::default());
+
     app.add_plugins(InputPlugin);
+    app.add_plugins(InputFocusPlugin);
+    app.add_plugins(InputDispatchPlugin);
 
     app.add_plugins(AssetPlugin::default());
 
@@ -73,7 +80,11 @@ fn main() {
     app.add_plugins(AnimationPlugin);
 
     app.add_plugins(StatesPlugin);
+
+    app.add_plugins(HanabiPlugin);
+
     app.add_systems(Startup, setup);
+
     app.run();
 }
 
